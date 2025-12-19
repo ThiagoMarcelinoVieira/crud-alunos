@@ -1,0 +1,589 @@
+/*
+ ------------------------
+  CONFIGURAÇÕES GLOBAIS
+ ------------------------
+*/
+.container {
+    background-color: transparent !important;
+}
+
+.cont {
+    max-width: 600px;
+}
+
+#titleCadastro {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    font-weight: bold;
+    color: #ffffff;
+    width: 100%;
+}
+
+/* --- FORM --- */
+form {
+    border: 3px solid #fff;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+/* --- NAVBAR --- */
+#nav {
+    border-bottom: 3px solid #fff;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* --- FOOTER --- */
+footer {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+#finalPreviewImage {
+    width: 150px;
+    height: 150px;
+    object-fit:cover;
+}
+
+#finalPreviewContainer {
+    max-width: 150px;
+    display: none;
+}
+
+#imgcontainer {
+    max-width: 300px;
+    max-height: 300px;
+}
+
+#imageToCrop {
+   display: block;
+   max-width: 100%;
+}
+
+#currentPhoto {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Estilo base para o ícone (Modo Escuro) */
+.input-group-text {
+    background-color: #212529; /* Mesmo fundo escuro do input */
+    color: #fff;               /* Ícone branco */
+    border: 1px solid #495057; /* Mesma borda do input */
+}
+
+/* Ajuste para o ícone no Modo Claro */
+body.light-mode .input-group-text {
+    background-color: #ffffff; /* Fundo branco */
+    color: #212529;            /* Ícone escuro */
+    border: 2px solid #ced4da; /* Borda mais grossa igual ao input light */
+}
+
+/*
+ ------------------------
+  LIGHT/DARK MODE STYLES
+ ------------------------
+*/
+
+/* Modo Claro (Inverte o Dark Mode padrão que está no body) */
+body.light-mode {
+    background-color: #f8f9fa !important; /* Fundo claro do Bootstrap */
+    color: #212529 !important; /* Texto escuro do Bootstrap */
+}
+
+/* --- FORM --- */
+body.light-mode form {
+    color: #212529 !important;
+    border: 3px solid #212529 !important;
+}
+
+/* --- NAVBAR --- */
+body.light-mode .navbar-dark.bg-black {
+    background-color: #ffffff !important; /* Navbar clara */
+    border-bottom: 3px solid #212529 !important;
+}
+
+/* --- FOOTER --- */
+body.light-mode footer {
+    background-color: #f8f9fa !important;
+    color: #212529 !important;
+    border-top: 2px solid #212529 !important;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#sair {
+    color: #dc3545 !important;
+}
+
+/* Deixa o texto do Navbar Brand e links escuros */
+body.light-mode .navbar-brand,
+body.light-mode .navbar-nav .nav-link,
+body.light-mode .dropdown-menu,
+body.light-mode .navbar-nav .nav-link,
+body.light-mode .dropdown-item {
+    color: #212529 !important;
+}
+
+body.light-mode .dropdown-menu {
+    border: 1px solid #212529 !important;
+}
+
+body.light-mode .navbar-nav .nav-link:hover,
+body.light-mode .dropdown-menu .dropdown-item:hover {
+    color: #0d6efd !important; /* Cor de hover azul padrão do Bootstrap */
+}
+
+/* Navbar Toggler (Ícone Hambúrguer) */
+body.light-mode .navbar-toggler-icon {
+    /* Mudar a cor do ícone do menu hambúrguer para preto no modo claro */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Dropdown Menu (Menu do Perfil) */
+body.light-mode .dropdown-menu.dropdown-menu-dark {
+    /* Sobrescreve as cores escuras do dropdown para o modo claro */
+    background-color: #ffffff !important;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+body.light-mode .dropdown-menu .dropdown-divider {
+    border-color: #212529 !important;
+}
+
+
+/* --- TÍTULO (Cadastro de Alunos / Editar Aluno) --- */
+body.light-mode #titleCadastro,
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3 {
+    color: #212529; /* Títulos escuros para contraste */
+}
+
+/* --- TABELA --- */
+body.light-mode .table {
+    border: 2px solid #dee2e6; /* Borda clara */
+    --bs-table-bg: #ffffff; /* Fundo branco */
+    --bs-table-color: #212529; /* Texto escuro */
+    --bs-table-striped-bg: #f2f2f2; /* Listras claras */
+    --bs-table-striped-color: #212529;
+    --bs-table-border-color: #dee2e6;
+}
+
+body.light-mode .table thead {
+    border-bottom: 2px solid #adb5bd;
+}
+
+body.light-mode .foto-perfil {
+    border: 2px solid #adb5bd;
+}
+
+
+/* --- FORMULÁRIOS (Corrigindo o problema do "tudo branco") --- */
+/* Esta regra garante que os labels e textos do form sejam visíveis */
+body.light-mode label {
+    color: #212529; 
+}
+
+/* Garante que os inputs não fiquem brancos sobre fundo branco com borda fraca */
+body.light-mode .form-control {
+    border: 2px solid #ced4da; /* Borda visível */
+    background-color: #ffffff;
+    color: #212529 !important;
+}
+
+body.light-mode #currentPhoto {
+    border: 3px solid #212529 !important;
+}
+
+body.light-mode #finalPreviewImage {
+    border: 3px solid #212529 !important;
+}
+
+/* Estilos para garantir visibilidade do checkbox no modo claro */
+body.light-mode .form-check-input[type="checkbox"] {
+    border-color: #333; /* Uma borda escura para o checkbox no modo claro */
+    background-color: #fff; /* Garante fundo branco para o checkbox em si */
+}
+
+/* Quando o checkbox está marcado no modo claro */
+body.light-mode .form-check-input[type="checkbox"]:checked {
+    background-color: #0d6efd; /* Cor de preenchimento azul do Bootstrap */
+    border-color: #0d6efd;
+}
+/*
+ --------------------
+  ESTILOS DE TABELA
+ --------------------
+*/
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 20px; 
+    overflow: hidden; 
+    border: 3px solid #f8f9fa;
+    --bs-table-bg: #282828;
+    --bs-table-color: #f8f9fa;
+    --bs-table-striped-bg: #323232;
+    --bs-table-striped-color: #f8f9fa;
+    --bs-table-border-color: #444444;
+}
+
+.table > :not(caption) > * > * {
+    background-color: var(--bs-table-bg);
+}
+
+.table thead {
+    border-bottom: 2px solid #555555;
+}
+
+.table th:nth-child(2) {
+    text-align: center;
+}
+
+.table td:nth-child(2) {
+    vertical-align: middle;
+}
+
+.foto-perfil {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #444;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ------------------------------------------------ */
+/* EFEITOS DE HOVER NA TABELA (Destaque de Linha) */
+/* ------------------------------------------------ */
+
+/* 1. Configuração Base da Linha */
+.table tbody tr {
+    transition: all 0.3s ease; /* Suaviza a animação */
+    cursor: pointer; /* Muda o mouse para a mãozinha */
+    position: relative;
+}
+
+/* 2. O Efeito ao Passar o Mouse (Geral) */
+.table tbody tr:hover {
+    transform: scale(1.01); /* Aumenta a linha muito levemente (1%) */
+    z-index: 10; /* Garante que a linha fique "por cima" das outras */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4); /* Sombra forte para dar profundidade */
+}
+
+/* 3. Efeito da Foto (Zoom) */
+.table tbody tr:hover .foto-perfil {
+    transform: scale(1.2); /* Aumenta a foto em 20% */
+    border-color: #00bfff; /* Muda a borda da foto para azul ciano */
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.6); /* Brilho na foto */
+    transition: all 0.3s ease;
+}
+
+/* 4. Detalhe da Barra Lateral Colorida (Dark Mode) */
+.table tbody tr:hover td:first-child {
+    border-left: 8px solid #00bfff; /* Barra azul ciano na esquerda */
+}
+
+/* ------------------------------------------------ */
+/* AJUSTES PARA O MODO CLARO (Light Mode) */
+/* ------------------------------------------------ */
+
+/* Ajuste da Sombra no Modo Claro (para não ficar muito pesada) */
+body.light-mode .table tbody tr:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra mais suave */
+    background-color: #fff; /* Garante fundo branco */
+}
+
+/* Ajuste da Barra Lateral e Foto no Modo Claro */
+body.light-mode .table tbody tr:hover td:first-child {
+    border-left: 5px solid #0d6efd; /* Barra azul padrão bootstrap */
+}
+
+body.light-mode .table tbody tr:hover .foto-perfil {
+    border-color: #0d6efd;
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+}
+
+/*
+ ------------------------
+  ESTILOS DE TABELA (Light Mode) - CORREÇÃO DE CONTRASTE
+ ------------------------
+*/
+body.light-mode .table {
+
+    /* 1. Unificação das Bordas: Usamos 3px para combinar com o modo escuro */
+    border: 3px solid #434446; /* Borda externa em um cinza claro nítido */
+    
+    /* Inverte as cores */
+    --bs-table-bg: #c4c4c4; /* Fundo branco para linhas pares */
+    --bs-table-color: #212529; /* Texto escuro */
+    
+    /* 2. Aumento do Contraste das Listras: Usaremos um cinza levemente mais escuro (#e9ecef) */
+    --bs-table-striped-bg: #e9ecef; /* Cinza claro que dá contraste */
+    --bs-table-striped-color: #212529;
+    --bs-table-border-color: #dee2e6; /* Borda interna clara (linhas divisórias) */
+}
+
+/* Ajuste da borda da foto de perfil para o modo claro */
+body.light-mode .foto-perfil {
+    border: 2px solid #212529;
+}
+
+/*
+ --------------------
+  ESTILOS DE BOTÕES
+ --------------------
+*/
+.btn-primary {
+    --bs-btn-bg: #0d6efd;
+    --bs-btn-border-color: #0d6efd;
+    --bs-btn-color: #ffffff;
+}
+
+.btn-warning {
+    --bs-btn-bg: #ffc107;
+    --bs-btn-border-color: #ffc107;
+    --bs-btn-color: #212529;
+}
+
+.btn-danger {
+    --bs-btn-bg: #dc3545;
+    --bs-btn-border-color: #dc3545;
+    --bs-btn-color: #ffffff;
+}
+
+/* ================================
+   PAGINAÇÃO (Dark + Light)
+=================================*/
+
+/* Caixa dos números */
+.pagination {
+    margin-top: 20px;
+}
+
+/* Botões */
+.page-link {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border: none !important;
+    transition: 0.2s ease;
+}
+
+/* Modo Dark */
+body:not(.light-mode) .page-link {
+    background-color: #2b2b2b;
+    color: #fff;
+}
+
+body:not(.light-mode) .page-link:hover {
+    background-color: #3d3d3d;
+}
+
+/* Botão ativo (dark) */
+body:not(.light-mode) .page-item.active .page-link {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+/* Modo Light */
+body.light-mode .page-link {
+    background-color: #e9ecef;
+    color: #212529;
+}
+
+body.light-mode .page-link:hover {
+    background-color: #d8d8d8;
+}
+
+/* Botão ativo (light) */
+body.light-mode .page-item.active .page-link {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Desabilitado */
+.page-item.disabled .page-link {
+    opacity: 0.6;
+}
+
+/* ----------------------------------------------------------------------- */
+/* NOVOS ESTILOS PARA view_profile.php */
+/* ----------------------------------------------------------------------- */
+
+/* Estilo do Cartão de Perfil */
+.profile-card {
+    max-width: 700px;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.5s ease;
+}
+
+/* Efeito de hover sutil */
+.profile-card:hover {
+    transform: translateY(-20px);
+}
+
+/* Foto de Perfil Grande */
+.profile-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    /* Adiciona uma sombra suave para destacar a foto */
+    box-shadow: 0 0 10px rgba(0, 191, 255, 0.6); /* Azul ciano para contraste */
+}
+
+.idview {
+    font-size: 1.1rem;
+    color: #00bfff; /* Azul ciano para destaque */
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+#linha {
+    border-color: #0d6efd !important; /* Linha divisória azul ciano */
+}
+
+/* ----------------------------------------------------------------------- */
+/* ESTILOS DO PERFIL NO LIGHT MODE */
+/* ----------------------------------------------------------------------- */
+
+body.light-mode .profile-card {
+    background-color: #ffffff !important; /* Fundo branco */
+    color: #212529 !important; /* Texto escuro */
+    border: 3px solid #0d6efd !important; /* Borda azul primária do Bootstrap */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Foto de Perfil no Modo Claro */
+body.light-mode .profile-image {
+    border: 3px solid #0d6efd !important; /* Borda azul primária */
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.5); /* Sombra azul suave */
+}
+
+/* Destaques (ícones, ID) no Modo Claro */
+body.light-mode .idview,
+body.light-mode .profile-card .text-info {
+    color: #0d6efd !important; /* Azul primário */
+}
+
+/* Texto mutado no Modo Claro */
+body.light-mode .profile-card .text-muted {
+    color: #6c757d !important; /* Cinza escuro (padrão Bootstrap) */
+}
+
+/* Linha Divisória no Modo Claro */
+body.light-mode .profile-card hr.border-info {
+    border-color: #dee2e6 !important; /* Cinza claro */
+}
+
+/* BOTÃO DESTACADO — ADICIONAR ALUNO */
+#btn-add-aluno {
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 15px 35px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0d6efd, #1a73e8);
+    color: #fff !important;
+    border: 3px solid rgba(255,255,255,0.4);
+    box-shadow: 0 0 12px rgba(13, 110, 253, 0.6);
+    transition: 0.25s ease-in-out;
+}
+
+#btn-add-aluno:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(13, 110, 253, 0.9);
+    background: linear-gradient(135deg, #1a73e8, #0d6efd);
+}
+
+/* DARK MODE – versão mais brilhante */
+body:not(.light-mode) #btn-add-aluno {
+    border: 3px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 14px rgba(0, 150, 255, 0.7);
+}
+
+/* LIGHT MODE – mantém o contraste */
+body.light-mode #btn-add-aluno {
+    border: 3px solid rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 15px rgba(13, 110, 253, 0.4);
+}
+
+/* -------------------------------------------------- */
+/* ESTILOS UNIFICADOS PARA INPUTS E SELECTS (BORDAS) */
+/* -------------------------------------------------- */
+
+/* Aplica a borda escura/forte para inputs de texto e selects */
+.form-control, 
+.form-select {
+    border: 1px solid #ced4da; /* Borda padrão suave */
+    background-color: #212529; /* Fundo escuro */
+    color: #fff !important; /* Texto branco */
+    border: 1px solid #495057; /* Borda cinza escura (padrão Bootstrap dark) */
+}
+
+
+/* Foco no Modo Escuro (Borda azul brilhante) */
+.form-control:focus,
+.form-select:focus {
+    background-color: #212529;
+    color: #fff;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* -------------------------------------------------- */
+/* AJUSTES ESPECÍFICOS PARA O MODO CLARO (Light Mode) */
+/* -------------------------------------------------- */
+
+/* Garante que no Light Mode as bordas sejam visíveis e consistentes */
+body.light-mode .form-control,
+body.light-mode .form-select {
+    background-color: #fff;
+    color: #212529 !important;
+    border: 2px solid #ced4da !important; /* Força uma borda sólida cinza */
+}
+
+/* Foco no Modo Claro */
+body.light-mode .form-control:focus,
+body.light-mode .form-select:focus {
+    border-color: #0d6efd !important; /* Borda azul ao focar */
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+input::placeholder {
+    color: #ced4da !important;
+}
+
+body.light-mode input::placeholder {
+    color: #212529 !important;
+}
+
+#tabledash {
+    min-width: 900px !important;
+}
+
+#btn-gerar-pdf {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    transition: 0.25s ease-in-out;
+    border: 3px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 14px rgba(0, 150, 255, 0.7);
+}
+
+#btn-gerar-pdf:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(13, 110, 253, 0.9);
+    background: linear-gradient(135deg, #1a73e8, #0d6efd);
+}
